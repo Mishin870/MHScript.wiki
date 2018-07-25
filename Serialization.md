@@ -1,10 +1,14 @@
 You can serialize compiled script to increase loading speed (run it without syntax processing)
 
 ## Serialization
-`script.serialize(Stream);`
+```C#
+script.serialize(Stream);
+```
 
 ## DeSerialization
-`Script script = engine.loadScript(Stream);`
+```C#
+Script script = engine.loadScript(Stream);
+```
 
 ## Example
 ```C#
