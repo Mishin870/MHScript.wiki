@@ -2,12 +2,14 @@ You can serialize compiled script to increase loading speed (run it without synt
 
 ## Serialization
 ```C#
-script.serialize(Stream);
+//The last argument specifies whether serialization should be optimized for the client part (c++)
+script.serialize(Engine, Stream, false);
 ```
 
 ## DeSerialization
 ```C#
-Script script = engine.loadScript(Stream);
+//The last argument determines whether the script was optimized for the client part
+Script script = engine.loadScript(Stream, false);
 ```
 
 ## Example
