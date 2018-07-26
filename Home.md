@@ -15,4 +15,4 @@ Script is just a block with commands (he himself is also a command) and with loc
 All MHScript operations are defined as commands, that execute all of their subcommands and process their results as they wants.
 When you run scripts on engine, they add to engine all of their local functions (or replace existing by name). That's not critical (script always have newest versions of him local functions), but make sure, that you don't have name collisions between cached old local functions and calls to global functions.
 
-See the "how to start" page.
+See the [how to start](https://github.com/Mishin870/MHScript/wiki/How-to-start) page.
