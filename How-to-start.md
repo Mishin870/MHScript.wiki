@@ -1,5 +1,6 @@
 ## Build
-Clone this repo, open MHScript.csproj in your VisualStudio and build this project. You will get the dll of this library.
+Clone this repo, open MHScript.csproj in your VisualStudio and build this project.
+You will get the dll of this library.
 Copy dll to your project and add reference to it.
 
 ## Prepare
