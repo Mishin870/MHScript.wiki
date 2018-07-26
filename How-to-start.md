@@ -49,3 +49,36 @@ script.execute(engine);
 //Script does nothing, but now we can execute "myTestFunction"
 engine.executeFunction("myTestFunction", "Hello, world!");
 ```
+
+## Complete example code
+```C#
+private object test(Engine engine, params object[] args) {
+    if (args.Length >= 1) {
+        MessageBox.Show(args[0].ToString());
+    } else {
+        MessageBox.Show("Неверное количество аргументов в test(..)!");
+    }
+    return null;
+}
+
+private void warning(string message) {
+    MessageBox.Show(message, "Warning!");
+}
+
+private string scriptText = @"
+  function myTestFunction(message) {
+    test('Your message: ' + message);
+  }
+";
+
+....
+Engine engine = new Engine(new Engine.WarningFunction(warning));
+engine.addGlobalFunction("test", new GlobalFunction() {
+    function = new GlobalFunction.UniversalFunction(test),
+    functionDocsName = "void test(string message)",
+    functionDocsDescription = "Выводит MessageBox на экран"
+});
+Script script = engine.parseScript(scriptText);
+script.execute(engine);
+engine.executeFunction("myTestFunction", "Hello, world!");
+```
