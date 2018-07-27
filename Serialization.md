@@ -8,8 +8,7 @@ script.serialize(Engine, Stream, false);
 
 ## DeSerialization
 ```C#
-//The last argument determines whether the script was optimized for the client part
-Script script = engine.loadScript(Stream, false);
+Script script = engine.loadScript(Stream);
 ```
 
 ## Example
