@@ -13,6 +13,6 @@ Script and Engine are very different objects. You can run many scripts on same e
 Engine is a "container" for all global/local functions, variables and standart types (static definitions).
 Script is just a block with commands (he himself is also a command) and with local functions, that contains commands.
 All MHScript operations are defined as commands, that execute all of their subcommands and process their results as they wants.
-When you run scripts on engine, they add to engine all of their local functions (or replace existing ones by name). That is not critical (script always have newest versions of his local functions), but make sure, that you don't have name collisions between cached old local functions and calls to global functions.
+When you run scripts in the engine, the engine clears the cached local functions and adds all local script functions to the cache. After that you can call the cached local functions from the C# (as well as from the script itself)
 
 See the [how to start](https://github.com/Mishin870/MHScript/wiki/How-to-start) page.
